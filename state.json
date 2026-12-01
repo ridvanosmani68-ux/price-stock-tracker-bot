@@ -1,0 +1,16 @@
+{
+  "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html": {
+    "name": "A Light in the Attic (Books)",
+    "price": 51.77,
+    "currency": "GBP",
+    "in_stock": true,
+    "last_check": "2026-12-01T09:35:12"
+  },
+  "https://scrapeme.live/shop/Bulbasaur/": {
+    "name": "Bulbasaur (ScrapeMe)",
+    "price": 63.0,
+    "currency": "GBP",
+    "in_stock": true,
+    "last_check": "2026-12-01T09:35:19"
+  }
+}
